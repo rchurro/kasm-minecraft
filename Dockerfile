@@ -11,7 +11,7 @@ ENV STARTUPDIR=/dockerstartup
 WORKDIR $HOME
 
 # renovate: datasource=github-releases depName=PrismLauncher/PrismLauncher
-ARG PRISM_VERSION=11.1.1
+ARG PRISM_VERSION=12.0.0
 
 # Java 21 covers 1.20.5–1.21.x, Java 25 covers 26.x; Prism downloads others on demand.
 RUN apt-get update \
