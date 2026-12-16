@@ -3,7 +3,7 @@
 # installing extras in a live session. Sessions are throwaway; persistence comes
 # from the workspace's persistent profile path, not the image.
 # No Minecraft game files (safe to publish). Dockerfile.baked adds them for private use.
-FROM kasmweb/core-ubuntu-noble:1.19.0@sha256:69730b0ee6a572635fad9f8cf3ecb3d40fb86e01000f964b2dab719c664f67f4
+FROM kasmweb/core-ubuntu-noble:1.19.0@sha256:40169e84575648c8ab625fb6a64a293cd8c711c4265c40695be33c954d3cb29f
 USER root
 
 ENV HOME=/home/kasm-default-profile
